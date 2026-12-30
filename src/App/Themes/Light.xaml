@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="Surface" Color="#F5F7F9"/>
+    <SolidColorBrush x:Key="Line" Color="#DDE3E9"/>
+    <SolidColorBrush x:Key="Ink" Color="#17202A"/>
+    <SolidColorBrush x:Key="Ink2" Color="#566270"/>
+    <SolidColorBrush x:Key="Trace" Color="#257DE0"/>
+    <SolidColorBrush x:Key="TraceWash" Color="#1A257DE0"/>
+    <SolidColorBrush x:Key="Track" Color="#CCE3FD"/>
+    <SolidColorBrush x:Key="Warning" Color="#FBB315"/>
+    <SolidColorBrush x:Key="Critical" Color="#DC3C3D"/>
+    <SolidColorBrush x:Key="Hover" Color="#1417202A"/>
+    <SolidColorBrush x:Key="Selected" Color="#2117202A"/>
+</ResourceDictionary>

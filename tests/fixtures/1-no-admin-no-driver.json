@@ -1,0 +1,3701 @@
+{
+  "Time": "2026-12-26T10:13:11.4190234+01:00",
+  "Elevated": false,
+  "PawnIoVersion": null,
+  "OpenMs": 3489,
+  "Devices": [
+    {
+      "Type": "Motherboard",
+      "Name": "ASUS TUF Z390-PLUS GAMING (WI-FI)",
+      "Parent": null,
+      "ReadMs": [
+        0.08,
+        0.02,
+        0,
+        0
+      ],
+      "Sensors": []
+    },
+    {
+      "Type": "Cpu",
+      "Name": "Intel Core i9-9900K",
+      "Parent": null,
+      "ReadMs": [
+        130.54,
+        84.48,
+        174.44,
+        191.68
+      ],
+      "Sensors": [
+        {
+          "Type": "Power",
+          "Name": "CPU Package",
+          "Id": "/intelcpu/0/power/0",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Power",
+          "Name": "CPU Cores",
+          "Id": "/intelcpu/0/power/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Power",
+          "Name": "CPU Memory",
+          "Id": "/intelcpu/0/power/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Power",
+          "Name": "CPU Platform",
+          "Id": "/intelcpu/0/power/4",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "CPU Core #1",
+          "Id": "/intelcpu/0/clock/1",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "CPU Core #2",
+          "Id": "/intelcpu/0/clock/2",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "CPU Core #3",
+          "Id": "/intelcpu/0/clock/3",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "CPU Core #4",
+          "Id": "/intelcpu/0/clock/4",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "CPU Core #5",
+          "Id": "/intelcpu/0/clock/5",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "CPU Core #6",
+          "Id": "/intelcpu/0/clock/6",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "CPU Core #7",
+          "Id": "/intelcpu/0/clock/7",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "CPU Core #8",
+          "Id": "/intelcpu/0/clock/8",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "Core Max",
+          "Id": "/intelcpu/0/temperature/0",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "Core Average",
+          "Id": "/intelcpu/0/temperature/1",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #1",
+          "Id": "/intelcpu/0/temperature/2",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #2",
+          "Id": "/intelcpu/0/temperature/3",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #3",
+          "Id": "/intelcpu/0/temperature/4",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #4",
+          "Id": "/intelcpu/0/temperature/5",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #5",
+          "Id": "/intelcpu/0/temperature/6",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #6",
+          "Id": "/intelcpu/0/temperature/7",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #7",
+          "Id": "/intelcpu/0/temperature/8",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #8",
+          "Id": "/intelcpu/0/temperature/9",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Package",
+          "Id": "/intelcpu/0/temperature/10",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #1 Distance to TjMax",
+          "Id": "/intelcpu/0/temperature/11",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #2 Distance to TjMax",
+          "Id": "/intelcpu/0/temperature/12",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #3 Distance to TjMax",
+          "Id": "/intelcpu/0/temperature/13",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #4 Distance to TjMax",
+          "Id": "/intelcpu/0/temperature/14",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #5 Distance to TjMax",
+          "Id": "/intelcpu/0/temperature/15",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #6 Distance to TjMax",
+          "Id": "/intelcpu/0/temperature/16",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #7 Distance to TjMax",
+          "Id": "/intelcpu/0/temperature/17",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "CPU Core #8 Distance to TjMax",
+          "Id": "/intelcpu/0/temperature/18",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Total",
+          "Id": "/intelcpu/0/load/0",
+          "Values": [
+            100,
+            100,
+            99.51,
+            99.93
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core Max",
+          "Id": "/intelcpu/0/load/1",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #1 Thread #1",
+          "Id": "/intelcpu/0/load/2",
+          "Values": [
+            100,
+            100,
+            97.4,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #1 Thread #2",
+          "Id": "/intelcpu/0/load/3",
+          "Values": [
+            100,
+            100,
+            100,
+            98.89
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #2 Thread #1",
+          "Id": "/intelcpu/0/load/4",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #2 Thread #2",
+          "Id": "/intelcpu/0/load/5",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #3 Thread #1",
+          "Id": "/intelcpu/0/load/6",
+          "Values": [
+            100,
+            100,
+            97.4,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #3 Thread #2",
+          "Id": "/intelcpu/0/load/7",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #4 Thread #1",
+          "Id": "/intelcpu/0/load/8",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #4 Thread #2",
+          "Id": "/intelcpu/0/load/9",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #5 Thread #1",
+          "Id": "/intelcpu/0/load/10",
+          "Values": [
+            100,
+            100,
+            97.4,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #5 Thread #2",
+          "Id": "/intelcpu/0/load/11",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #6 Thread #1",
+          "Id": "/intelcpu/0/load/12",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #6 Thread #2",
+          "Id": "/intelcpu/0/load/13",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #7 Thread #1",
+          "Id": "/intelcpu/0/load/14",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #7 Thread #2",
+          "Id": "/intelcpu/0/load/15",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #8 Thread #1",
+          "Id": "/intelcpu/0/load/16",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "CPU Core #8 Thread #2",
+          "Id": "/intelcpu/0/load/17",
+          "Values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Memory",
+      "Name": "Virtual Memory",
+      "Parent": null,
+      "ReadMs": [
+        0.67,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Memory",
+          "Id": "/vram/load/1",
+          "Values": [
+            66.03841,
+            66.02997,
+            66.104034,
+            66.09656
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Memory Used",
+          "Id": "/vram/data/2",
+          "Values": [
+            50.91031,
+            50.903805,
+            50.960907,
+            50.955135
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Memory Available",
+          "Id": "/vram/data/3",
+          "Values": [
+            26.18166,
+            26.188164,
+            26.131062,
+            26.136833
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Memory",
+      "Name": "Total Memory",
+      "Parent": null,
+      "ReadMs": [
+        0.23,
+        0,
+        0,
+        0
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Memory",
+          "Id": "/ram/load/0",
+          "Values": [
+            44.905857,
+            44.92085,
+            44.99862,
+            45.0162
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Memory Used",
+          "Id": "/ram/data/0",
+          "Values": [
+            28.702122,
+            28.711704,
+            28.761414,
+            28.772652
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Memory Available",
+          "Id": "/ram/data/1",
+          "Values": [
+            35.21409,
+            35.204506,
+            35.154797,
+            35.14356
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "GpuNvidia",
+      "Name": "NVIDIA GeForce RTX 4090",
+      "Parent": null,
+      "ReadMs": [
+        90.44,
+        85.76,
+        94.38,
+        91.86
+      ],
+      "Sensors": [
+        {
+          "Type": "Voltage",
+          "Name": "GPU Core Voltage",
+          "Id": "/gpu-nvidia/0/voltage/0",
+          "Values": [
+            0.89,
+            0.89,
+            0.89,
+            0.89
+          ]
+        },
+        {
+          "Type": "Power",
+          "Name": "GPU Package",
+          "Id": "/gpu-nvidia/0/power/0",
+          "Values": [
+            50.753,
+            50.824,
+            50.97,
+            50.739
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "GPU Core",
+          "Id": "/gpu-nvidia/0/clock/0",
+          "Values": [
+            210,
+            210,
+            210,
+            210
+          ]
+        },
+        {
+          "Type": "Clock",
+          "Name": "GPU Memory",
+          "Id": "/gpu-nvidia/0/clock/4",
+          "Values": [
+            10501.984,
+            10501.984,
+            10501.984,
+            10501.984
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "GPU Core",
+          "Id": "/gpu-nvidia/0/temperature/0",
+          "Values": [
+            42,
+            42,
+            42,
+            42
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "GPU Hot Spot",
+          "Id": "/gpu-nvidia/0/temperature/2",
+          "Values": [
+            51.03125,
+            51.125,
+            51,
+            51.0625
+          ]
+        },
+        {
+          "Type": "Temperature",
+          "Name": "GPU Memory Junction",
+          "Id": "/gpu-nvidia/0/temperature/3",
+          "Values": [
+            52,
+            52,
+            54,
+            52
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "GPU Core",
+          "Id": "/gpu-nvidia/0/load/0",
+          "Values": [
+            25,
+            29,
+            23,
+            28
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "GPU Memory Controller",
+          "Id": "/gpu-nvidia/0/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "GPU Video Engine",
+          "Id": "/gpu-nvidia/0/load/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "GPU Bus",
+          "Id": "/gpu-nvidia/0/load/3",
+          "Values": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "GPU Memory",
+          "Id": "/gpu-nvidia/0/load/3",
+          "Values": [
+            11.974014,
+            11.9752865,
+            11.9752865,
+            11.9752865
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "GPU Power",
+          "Id": "/gpu-nvidia/0/load/4",
+          "Values": [
+            11.204,
+            11.262,
+            11.294,
+            11.353
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "GPU Board Power",
+          "Id": "/gpu-nvidia/0/load/5",
+          "Values": [
+            11.71,
+            11.188,
+            12.09,
+            11.147
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D 3D",
+          "Id": "/gpu-nvidia/0/load/7",
+          "Values": [
+            16.718754,
+            15.109794,
+            14.952858,
+            15.324539
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Copy",
+          "Id": "/gpu-nvidia/0/load/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Copy",
+          "Id": "/gpu-nvidia/0/load/9",
+          "Values": [
+            0.0019847944,
+            0.0018533055,
+            0.0029304144,
+            0.0025761914
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Copy",
+          "Id": "/gpu-nvidia/0/load/10",
+          "Values": [
+            0,
+            0.04588981,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Copy",
+          "Id": "/gpu-nvidia/0/load/11",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Copy",
+          "Id": "/gpu-nvidia/0/load/12",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Copy",
+          "Id": "/gpu-nvidia/0/load/13",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Optical Flow Accelerator 0",
+          "Id": "/gpu-nvidia/0/load/14",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Overlay",
+          "Id": "/gpu-nvidia/0/load/15",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Security",
+          "Id": "/gpu-nvidia/0/load/16",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Security_1",
+          "Id": "/gpu-nvidia/0/load/17",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Video Decode",
+          "Id": "/gpu-nvidia/0/load/18",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Video Encode",
+          "Id": "/gpu-nvidia/0/load/19",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D Video Encode",
+          "Id": "/gpu-nvidia/0/load/20",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Load",
+          "Name": "D3D VR",
+          "Id": "/gpu-nvidia/0/load/21",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Fan",
+          "Name": "GPU Fan 1",
+          "Id": "/gpu-nvidia/0/fan/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Fan",
+          "Name": "GPU Fan 2",
+          "Id": "/gpu-nvidia/0/fan/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Control",
+          "Name": "GPU Fan 1",
+          "Id": "/gpu-nvidia/0/control/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Control",
+          "Name": "GPU Fan 2",
+          "Id": "/gpu-nvidia/0/control/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "SmallData",
+          "Name": "GPU Memory Free",
+          "Id": "/gpu-nvidia/0/smalldata/0",
+          "Values": [
+            21622,
+            21622,
+            21622,
+            21622
+          ]
+        },
+        {
+          "Type": "SmallData",
+          "Name": "GPU Memory Used",
+          "Id": "/gpu-nvidia/0/smalldata/1",
+          "Values": [
+            2941,
+            2941,
+            2941,
+            2941
+          ]
+        },
+        {
+          "Type": "SmallData",
+          "Name": "GPU Memory Total",
+          "Id": "/gpu-nvidia/0/smalldata/2",
+          "Values": [
+            24564,
+            24564,
+            24564,
+            24564
+          ]
+        },
+        {
+          "Type": "SmallData",
+          "Name": "D3D Dedicated Memory Used",
+          "Id": "/gpu-nvidia/0/smalldata/3",
+          "Values": [
+            2528.4258,
+            2528.7383,
+            2528.7383,
+            2528.7383
+          ]
+        },
+        {
+          "Type": "SmallData",
+          "Name": "D3D Shared Memory Used",
+          "Id": "/gpu-nvidia/0/smalldata/4",
+          "Values": [
+            180.75,
+            180.75,
+            180.75,
+            180.75
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "GPU PCIe Rx",
+          "Id": "/gpu-nvidia/0/throughput/0",
+          "Values": [
+            150400000,
+            74399740,
+            148749310,
+            131200000
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "GPU PCIe Tx",
+          "Id": "/gpu-nvidia/0/throughput/1",
+          "Values": [
+            27199488,
+            23449600,
+            20049920,
+            17899520
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "Bluetooth-Netzwerkverbindung",
+      "Parent": null,
+      "ReadMs": [
+        9.45,
+        0.4,
+        13.48,
+        4.12
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000001%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000001%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000001%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000001%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000001%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "Ethernet",
+      "Parent": null,
+      "ReadMs": [
+        2.52,
+        0.51,
+        16.54,
+        0.68
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000002%7D/load/1",
+          "Values": [
+            0.0018971933,
+            0.0021775176,
+            0.00941247,
+            0.004959271
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000002%7D/data/2",
+          "Values": [
+            8.460925,
+            8.460926,
+            8.460934,
+            8.460937
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000002%7D/data/3",
+          "Values": [
+            1.5976716,
+            1.597673,
+            1.5976802,
+            1.5976852
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000002%7D/throughput/7",
+          "Values": [
+            1022.8686,
+            1385.8287,
+            5879.3633,
+            2362.5144
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000002%7D/throughput/8",
+          "Values": [
+            1348.6229,
+            1336.0682,
+            5886.2246,
+            3836.5742
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "Ethernet (Kerneldebugger)",
+      "Parent": null,
+      "ReadMs": [
+        0.04,
+        0.03,
+        0.05,
+        0.08
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000003%7D/load/1",
+          "Values": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000003%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000003%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000003%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000003%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "Ethernet-QoS Packet Scheduler-0000",
+      "Parent": null,
+      "ReadMs": [
+        15.94,
+        0.11,
+        6.51,
+        0.45
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000004%7D/load/1",
+          "Values": [
+            0.0018827607,
+            0.0021812308,
+            0.00929865,
+            0.0050161425
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000004%7D/data/2",
+          "Values": [
+            8.460925,
+            8.460926,
+            8.460934,
+            8.460937
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000004%7D/data/3",
+          "Values": [
+            1.5976716,
+            1.597673,
+            1.5976802,
+            1.5976852
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000004%7D/throughput/7",
+          "Values": [
+            1015.0873,
+            1388.192,
+            5808.2666,
+            2389.6072
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000004%7D/throughput/8",
+          "Values": [
+            1338.3635,
+            1338.3467,
+            5815.045,
+            3880.571
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "Ethernet-WFP 802.3 MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        7.64,
+        0.25,
+        13.95,
+        0.34
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000005%7D/load/1",
+          "Values": [
+            0.0017913391,
+            0.0022102918,
+            0.009254111,
+            0.0050383313
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000005%7D/data/2",
+          "Values": [
+            8.460925,
+            8.460926,
+            8.460934,
+            8.460937
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000005%7D/data/3",
+          "Values": [
+            1.5976716,
+            1.597673,
+            1.5976802,
+            1.5976852
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000005%7D/throughput/7",
+          "Values": [
+            965.79755,
+            1406.687,
+            5780.4463,
+            2400.1775
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000005%7D/throughput/8",
+          "Values": [
+            1273.3763,
+            1356.1776,
+            5787.1924,
+            3897.7366
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "Ethernet-WFP Native MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.12,
+        0.24,
+        13.24,
+        0.31
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000006%7D/load/1",
+          "Values": [
+            0.0017511102,
+            0.0022241613,
+            0.009389623,
+            0.004860916
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000006%7D/data/2",
+          "Values": [
+            8.460925,
+            8.460926,
+            8.460934,
+            8.460937
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000006%7D/data/3",
+          "Values": [
+            1.5976716,
+            1.597673,
+            1.5976804,
+            1.5976852
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000006%7D/throughput/7",
+          "Values": [
+            944.1082,
+            1415.514,
+            5838.096,
+            2308.6553
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000006%7D/throughput/8",
+          "Values": [
+            1244.7795,
+            1364.6876,
+            5898.933,
+            3767.49
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 1",
+      "Parent": null,
+      "ReadMs": [
+        0.09,
+        0.3,
+        5.83,
+        0.39
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000007%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000007%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000007%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000007%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000007%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 1-Native WiFi Filter Driver-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.16,
+        0.06,
+        0.47,
+        0.34
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000008%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000008%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000008%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000008%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000008%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 1-QoS Packet Scheduler-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.07,
+        4.12,
+        2.89,
+        0.22
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000009%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000009%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000009%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000009%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000009%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 1-WFP 802.3 MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.12,
+        0.48,
+        5.49,
+        0.26
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000010%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000010%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000010%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000010%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000010%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 1-WFP Native MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.23,
+        1.51,
+        17.23,
+        0.22
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000011%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000011%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000011%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000011%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000011%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 10",
+      "Parent": null,
+      "ReadMs": [
+        0.22,
+        0.04,
+        0.06,
+        0.04
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000012%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000012%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000012%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000012%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000012%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 10-QoS Packet Scheduler-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.03,
+        0.04,
+        0.02,
+        0.03
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000013%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000013%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000013%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000013%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000013%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 10-WFP Native MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.04,
+        0.02,
+        0.06,
+        0.03
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000014%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000014%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000014%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000014%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000014%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 2",
+      "Parent": null,
+      "ReadMs": [
+        0.11,
+        0.34,
+        0.26,
+        1.05
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000015%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000015%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000015%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000015%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000015%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 2-Native WiFi Filter Driver-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.08,
+        4.78,
+        1.77,
+        1.14
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000016%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000016%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000016%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000016%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000016%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 2-QoS Packet Scheduler-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.06,
+        0.54,
+        0.07,
+        0.27
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000017%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000017%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000017%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000017%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000017%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 2-WFP 802.3 MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.15,
+        0.1,
+        0.04,
+        0.1
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000018%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000018%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000018%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000018%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000018%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 2-WFP Native MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.07,
+        0.94,
+        0.04,
+        0.1
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000019%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000019%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000019%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000019%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000019%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 7",
+      "Parent": null,
+      "ReadMs": [
+        0.03,
+        0.04,
+        0.04,
+        0.03
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000020%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000020%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000020%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000020%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000020%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 8",
+      "Parent": null,
+      "ReadMs": [
+        0.02,
+        0.03,
+        0.02,
+        0.02
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000021%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000021%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000021%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000021%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000021%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 8-QoS Packet Scheduler-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.04,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000022%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000022%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000022%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000022%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000022%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 8-WFP Native MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.02,
+        0.02,
+        0.02,
+        0.04
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000023%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000023%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000023%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000023%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000023%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 9",
+      "Parent": null,
+      "ReadMs": [
+        0.02,
+        0.02,
+        0.02,
+        0.03
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000024%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000024%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000024%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000024%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000024%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 9-QoS Packet Scheduler-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.02,
+        0.02,
+        0.03,
+        0.02
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000025%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000025%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000025%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000025%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000025%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "LAN-Verbindung* 9-WFP Native MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.03,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000026%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000026%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000026%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000026%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000026%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "vEthernet (Default Switch)",
+      "Parent": null,
+      "ReadMs": [
+        0.08,
+        1.3,
+        3.37,
+        0.08
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000027%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000027%7D/data/2",
+          "Values": [
+            0.0040088343,
+            0.0040088343,
+            0.0040088343,
+            0.0040088343
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000027%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000027%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000027%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "vEthernet (Default Switch)-QoS Packet Scheduler-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.06,
+        2.06,
+        6.03,
+        0.16
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000028%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000028%7D/data/2",
+          "Values": [
+            0.0040088343,
+            0.0040088343,
+            0.0040088343,
+            0.0040088343
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000028%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000028%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000028%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "vEthernet (Default Switch)-WFP 802.3 MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.06,
+        1.92,
+        0.11,
+        0.41
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000029%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000029%7D/data/2",
+          "Values": [
+            0.0040088343,
+            0.0040088343,
+            0.0040088343,
+            0.0040088343
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000029%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000029%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000029%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "vEthernet (Default Switch)-WFP Native MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.05,
+        0.21,
+        2.68,
+        0.25
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000030%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000030%7D/data/2",
+          "Values": [
+            0.0040088343,
+            0.0040088343,
+            0.0040088343,
+            0.0040088343
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000030%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000030%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000030%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "vSwitch (Default Switch)",
+      "Parent": null,
+      "ReadMs": [
+        0.04,
+        0.07,
+        0.3,
+        0.17
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000031%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000031%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000031%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000031%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000031%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "vSwitch (Default Switch)-Hyper-V Virtual Switch Extension Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.03,
+        0.27,
+        0.05,
+        0.21
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000032%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000032%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000032%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000032%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000032%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "WLAN",
+      "Parent": null,
+      "ReadMs": [
+        0.05,
+        0.06,
+        0.05,
+        2.43
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000033%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000033%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000033%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000033%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000033%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "WLAN-Native WiFi Filter Driver-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.04,
+        0.06,
+        0.04,
+        4.8
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000034%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000034%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000034%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000034%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000034%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "WLAN-QoS Packet Scheduler-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.04,
+        0.04,
+        0.04,
+        0.67
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000035%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000035%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000035%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000035%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000035%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "WLAN-Virtual WiFi Filter Driver-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.06,
+        0.05,
+        0.04,
+        0.37
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000036%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000036%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000036%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000036%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000036%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "WLAN-WFP 802.3 MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.06,
+        0.05,
+        0.05,
+        4.37
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000037%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000037%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000037%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000037%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000037%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Network",
+      "Name": "WLAN-WFP Native MAC Layer LightWeight Filter-0000",
+      "Parent": null,
+      "ReadMs": [
+        0.04,
+        0.06,
+        0.04,
+        2.06
+      ],
+      "Sensors": [
+        {
+          "Type": "Load",
+          "Name": "Network Utilization",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000038%7D/load/1",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Uploaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000038%7D/data/2",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Data",
+          "Name": "Data Downloaded",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000038%7D/data/3",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Upload Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000038%7D/throughput/7",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "Type": "Throughput",
+          "Name": "Download Speed",
+          "Id": "/nic/%7B00000000-0000-0000-0000-000000000038%7D/throughput/8",
+          "Values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

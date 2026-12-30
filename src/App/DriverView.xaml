@@ -1,0 +1,27 @@
+<UserControl x:Class="HardwareMonitor.App.DriverView" x:ClassModifier="internal"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+        <StackPanel Margin="20,22,20,24" MaxWidth="640" HorizontalAlignment="Left">
+            <TextBlock x:Name="Headline" Style="{StaticResource Heading}" AutomationProperties.LiveSetting="Polite"/>
+            <TextBlock x:Name="Explanation" TextWrapping="Wrap" LineHeight="21" Margin="0,8,0,0"/>
+            <Grid x:Name="Comparison" Margin="0,18,0,0">
+                <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="24"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                <StackPanel>
+                    <TextBlock Style="{StaticResource Secondary}">Needs the driver</TextBlock>
+                    <TextBlock TextWrapping="Wrap" LineHeight="21" Margin="0,4,0,0">CPU temperature and power, CPU and case fans, board temperatures and voltages</TextBlock>
+                </StackPanel>
+                <StackPanel Grid.Column="2">
+                    <TextBlock Style="{StaticResource Secondary}">Works without it</TextBlock>
+                    <TextBlock TextWrapping="Wrap" LineHeight="21" Margin="0,4,0,0">Graphics card, CPU load, memory and network. Drives need only admin rights.</TextBlock>
+                </StackPanel>
+            </Grid>
+            <TextBlock x:Name="Warning" TextWrapping="Wrap" Style="{StaticResource Secondary}" Margin="0,18,0,0">Some anti-cheat software, such as FACEIT, does not accept this driver. If you play with it, go on without the driver.</TextBlock>
+            <StackPanel Orientation="Horizontal" Margin="0,20,0,0">
+                <Button x:Name="GetButton" Style="{StaticResource Action}" Click="OnGet" Margin="0,0,8,0">Open pawnio.eu</Button>
+                <Button x:Name="RestartButton" Style="{StaticResource Action}" Click="OnRestart" Margin="0,0,8,0">Restart as admin</Button>
+                <Button x:Name="DeclineButton" Style="{StaticResource Action}" Background="Transparent" Click="OnDecline">Go on without the driver</Button>
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
